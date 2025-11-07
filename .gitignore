@@ -1,0 +1,5 @@
+#environmental variavle
+.env
+
+#node mudules
+node_modules/
